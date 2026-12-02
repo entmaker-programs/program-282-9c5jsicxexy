@@ -1,0 +1,23 @@
+[
+  {
+    "name": "max_consecutive_ai_messages",
+    "type": "Integer",
+    "description": "Maximum number of consecutive AI messages in a chain. The site enforces it (at most 5): once a chain holds this many AI messages, no AI in the channel runs or sends until a person writes.",
+    "defaultValue": "5",
+    "isSystem": true
+  },
+  {
+    "name": "max_credit_limit",
+    "type": "Integer",
+    "description": "Maximum milli-credits charged per run. Controls how much charge is required before a run can execute.",
+    "defaultValue": "200000",
+    "isSystem": true
+  },
+  {
+    "name": "prompt_instructions",
+    "type": "String",
+    "description": "Sent to AI between the character name and the chat history.",
+    "defaultValue": "Write a chat message. Don't prefix it with your name. Here is the chat history:",
+    "isSystem": false
+  }
+]
